@@ -1,0 +1,27 @@
+{
+  "selected_model": "Random Forest",
+  "threshold": 0.061244749660055615,
+  "features": [
+    "age",
+    "balance",
+    "pdays",
+    "previous",
+    "job",
+    "marital",
+    "education",
+    "default",
+    "housing",
+    "loan",
+    "poutcome"
+  ],
+  "selection": "validation average precision; threshold validation max F1; untouched ordered test",
+  "seed": 42,
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "sklearn": "1.8.0",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "rows": 45211,
+  "columns_original": 17,
+  "missing_cells": 0,
+  "duplicate_exact_rows_excluding_id": 0,
+  "unknown_category_counts": {
+    "job": 288,
+    "marital": 0,
+    "education": 1857,
+    "default": 0,
+    "housing": 0,
+    "loan": 0,
+    "contact": 13020,
+    "month": 0,
+    "poutcome": 36959,
+    "y": 0
+  },
+  "pdays_minus_one": 36954,
+  "sha256": "d1513ec63b385506f7cfce9f2c5caa9fe99e7ba4e8c3fa264b3aaf0f849ed32d"
+}

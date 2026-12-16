@@ -1,0 +1,6 @@
+prior_contact,poutcome,records,subscriptions,subscription_rate
+Not previously contacted,unknown,36954,3384,0.09157330735509012
+Previously contacted,failure,4901,618,0.1260967149561314
+Previously contacted,other,1840,307,0.16684782608695653
+Previously contacted,success,1511,978,0.6472534745201853
+Previously contacted,unknown,5,2,0.4

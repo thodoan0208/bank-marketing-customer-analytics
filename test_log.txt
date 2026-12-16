@@ -1,0 +1,29 @@
+test_01_rows (tests.test_project.TestBank.test_01_rows) ... ok
+test_02_fields (tests.test_project.TestBank.test_02_fields) ... ok
+test_03_keys (tests.test_project.TestBank.test_03_keys) ... ok
+test_04_nulls (tests.test_project.TestBank.test_04_nulls) ... ok
+test_05_target (tests.test_project.TestBank.test_05_target) ... ok
+test_06_subscriptions (tests.test_project.TestBank.test_06_subscriptions) ... ok
+test_07_nonnegative (tests.test_project.TestBank.test_07_nonnegative) ... ok
+test_08_pdays (tests.test_project.TestBank.test_08_pdays) ... ok
+test_09_SQL_recon (tests.test_project.TestBank.test_09_SQL_recon) ... ok
+test_10_mart_rows (tests.test_project.TestBank.test_10_mart_rows) ... ok
+test_11_channels (tests.test_project.TestBank.test_11_channels) ... ok
+test_12_segments (tests.test_project.TestBank.test_12_segments) ... ok
+test_13_month (tests.test_project.TestBank.test_13_month) ... ok
+test_14_splits (tests.test_project.TestBank.test_14_splits) ... ok
+test_15_no_leak_features (tests.test_project.TestBank.test_15_no_leak_features) ... ok
+test_16_prediction_scope (tests.test_project.TestBank.test_16_prediction_scope) ... ok
+test_17_probability_bounds (tests.test_project.TestBank.test_17_probability_bounds) ... ok
+test_18_prediction_truth (tests.test_project.TestBank.test_18_prediction_truth) ... ok
+test_19_threshold (tests.test_project.TestBank.test_19_threshold) ... ok
+test_20_lift_recon (tests.test_project.TestBank.test_20_lift_recon) ... ok
+test_21_model_recon (tests.test_project.TestBank.test_21_model_recon) ... ok
+test_22_validation_selection (tests.test_project.TestBank.test_22_validation_selection) ... ok
+test_23_threshold_toy (tests.test_project.TestBank.test_23_threshold_toy) ... ok
+test_24_audit (tests.test_project.TestBank.test_24_audit) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.431s
+
+OK
