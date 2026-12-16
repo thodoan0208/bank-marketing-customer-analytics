@@ -1,7 +1,7 @@
 # Hướng dẫn từng bước – Bank Marketing Customer Analytics V2
 
 ## 1. Giữ nguyên project cũ
-Repository BankMarketing là BI foundation; không rename, ghi đè hoặc xóa. Tạo repository mới tên bank-marketing-customer-analytics-v2. Dữ liệu public của ngân hàng Bồ Đào Nha từ UCI, không phải dữ liệu nội bộ Sacombank/THACO.
+Repository hiện tại là bank-marketing-customer-analytics. Phiên bản BankMarketing năm 2024 được giữ trong legacy/, cùng nhánh backup-before-v2-layout-20261216. V2 nằm ở root với các thư mục riêng. Dữ liệu public của ngân hàng Bồ Đào Nha từ UCI, không phải dữ liệu nội bộ Sacombank/THACO.
 
 ## 2. Chạy Colab
 Download ZIP, mở https://colab.research.google.com/ và New notebook. Tên Bank_Marketing_V2.ipynb. Upload ZIP bằng Files > Upload (chưa giải nén trên máy).
@@ -51,7 +51,7 @@ Trong Colab tạo cell:
 from google.colab import files
 files.download("Bank_Marketing_Executed.zip")
 ```
-Giải nén. Tạo public repo mới https://github.com/new (bank-marketing-customer-analytics-v2), không tạo README nếu sử dụng file trong ZIP. Add file > Upload files, kéo toàn bộ nội dung bên trong bank_marketing_v2 vào root, không upload ZIP. Commit message: Add public bank marketing analytics and validated ML results. Nếu không giữ folder, dùng Git CLI (repository mới phải tồn tại):
+Giải nén. Repository hiện tại đã được tổ chức tại https://github.com/thodoan0208/bank-marketing-customer-analytics. Không cần tạo repo mới hay upload lại toàn bộ. Nếu cập nhật kết quả Colab, chỉ cập nhật các file cần đổi vào đúng thư mục. Không upload ZIP hoặc dồn file vào root. Nếu muốn khởi tạo một bản sao độc lập khác, dùng Git CLI (repository mới phải tồn tại):
 ```bash
 git init
 git add .
